@@ -1,4 +1,4 @@
-<h1 align="left">Hello World!! 👋</h1>
+<h1 align="left">console.log("Hello World!! 👋")</h1>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=2000&pause=000&color=B716FF&weight=500&background=00F1FF00&multiline=true&width=475&height=100&lines=EAT+MEOW;SLEEP+MEOW;CODE+MEOW;REPEAT" alt="Typing SVG" /></a>
 
